@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "p3_line_drift",
+  "position": {
+    "x": 640,
+    "y": 320,
+    "z": 3000,
+    "width": 620,
+    "height": 370,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SensorDrift9068Monthly"
+                    }
+                  },
+                  "Property": "month"
+                }
+              },
+              "queryRef": "SensorDrift9068Monthly.month",
+              "nativeQueryRef": "month",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "SensorDrift9068Monthly"
+                        }
+                      },
+                      "Property": "median_rel_diff_pct"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(SensorDrift9068Monthly.median_rel_diff_pct)",
+              "nativeQueryRef": "median_rel_diff_pct"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly Pyranometer Drift — Pad 1 vs Pad 2 (%)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

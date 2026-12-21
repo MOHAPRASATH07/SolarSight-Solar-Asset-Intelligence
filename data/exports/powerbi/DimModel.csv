@@ -1,0 +1,4 @@
+model_name,model_family,description,uses_target_fitting,train_cutoff_date
+linear_poa,Simple Reference,Origin-constrained linear regression AC_kW = 0.6530 * POA_Wm2,True,2022-09-18
+pvlib_pvwatts,Physics-Informed,"pvlib Faiman cell temp + PVWatts DC (893 kW, gamma=-0.0038/C) + inverter (715 kW, eta=0.96, derate=0.88)",False,N/A (physics)
+hgbr_ml,Machine Learning,"HistGradientBoostingRegressor on POA, ambient temp, wind speed, hour, month",True,2022-09-18

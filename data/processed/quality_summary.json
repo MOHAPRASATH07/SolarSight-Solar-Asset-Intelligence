@@ -1,0 +1,130 @@
+{
+  "2107_total_intervals": 315551,
+  "2107_valid_intervals": 222806,
+  "2107_valid_pct": 70.61,
+  "2107_issues": [
+    {
+      "asset_id": "2107",
+      "rule_code": "missing_power",
+      "severity": "high",
+      "description": "Missing AC meter power observation",
+      "flagged_intervals": 5322,
+      "total_intervals": 315551,
+      "pct_of_intervals": 1.687
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "missing_poa",
+      "severity": "high",
+      "description": "Missing POA irradiance observation",
+      "flagged_intervals": 90453,
+      "total_intervals": 315551,
+      "pct_of_intervals": 28.665
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "missing_temp",
+      "severity": "medium",
+      "description": "Missing ambient temperature observation",
+      "flagged_intervals": 77563,
+      "total_intervals": 315551,
+      "pct_of_intervals": 24.58
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "missing_wind",
+      "severity": "low",
+      "description": "Missing wind speed observation",
+      "flagged_intervals": 80204,
+      "total_intervals": 315551,
+      "pct_of_intervals": 25.417
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "power_out_of_range",
+      "severity": "high",
+      "description": "AC power < 0 or > 110% DC capacity",
+      "flagged_intervals": 1,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.0
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "poa_out_of_range",
+      "severity": "high",
+      "description": "POA < 0 or > 1,450 W/m2",
+      "flagged_intervals": 0,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.0
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "poa_clamped_1400",
+      "severity": "medium",
+      "description": "POA hitting >= 1,399 W/m2 upper clip",
+      "flagged_intervals": 0,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.0
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "temp_out_of_range",
+      "severity": "medium",
+      "description": "Ambient temp outside [-40, 55] C",
+      "flagged_intervals": 0,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.0
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "stuck_power",
+      "severity": "medium",
+      "description": "AC power stuck > 1 kW for >= 3 hours",
+      "flagged_intervals": 0,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.0
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "stuck_poa",
+      "severity": "medium",
+      "description": "POA stuck > 1 W/m2 for >= 3 hours",
+      "flagged_intervals": 0,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.0
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "night_generation",
+      "severity": "medium",
+      "description": "AC power > 5 kW when POA <= 5 W/m2",
+      "flagged_intervals": 764,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.242
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "daylight_zero_gen",
+      "severity": "high",
+      "description": "AC power <= 1 kW when POA > 200 W/m2",
+      "flagged_intervals": 414,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.131
+    }
+  ],
+  "9068_cross_sensor": {
+    "asset_id": "9068",
+    "nighttime_negative_poa_pad1": 66961,
+    "nighttime_negative_poa_pad2": 66661,
+    "daylight_obs_compared": 51386,
+    "pyranometer_mae_wm2": 53.35,
+    "pyranometer_bias_wm2": -1.0,
+    "pyranometer_pct_gt_5pct_diff": 36.62,
+    "meter_spike_gt_110pct_cap": 1713,
+    "meter_negative_lt_minus50kw": 10800,
+    "meter_min_kw": -2666.0,
+    "meter_max_kw": 16595.0,
+    "inv_sum_min_kw": 0.0,
+    "inv_sum_max_kw": 3840.8
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "duckdb_path": "E:\\project\\Intern2\\data\\processed\\solarsight.duckdb",
+  "table_row_counts": {
+    "dim_asset": 2,
+    "dim_sensor": 563,
+    "dim_date": 3287,
+    "dim_model": 3,
+    "fact_generation_15m": 315551,
+    "fact_data_quality": 3287,
+    "fact_events": 14,
+    "fact_model_evaluation": 96024,
+    "sensor_drift_9068_monthly": 16,
+    "quality_issues_2107": 12
+  },
+  "powerbi_exports_dir": "E:\\project\\Intern2\\data\\exports\\powerbi",
+  "kpi_snapshot_2107": {
+    "total_days": 3287,
+    "total_actual_kwh": 11850321.0,
+    "total_matched_actual_kwh": 9001422.2,
+    "total_expected_kwh": 9356041.4,
+    "total_deviation_kwh": -354619.2,
+    "avg_daily_coverage_pct": 70.61
+  }
+}

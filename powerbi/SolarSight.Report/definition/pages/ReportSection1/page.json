@@ -1,0 +1,6 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "ReportSection1",
+  "displayName": "Executive Overview",
+  "displayOption": "DeprecatedDynamic"
+}

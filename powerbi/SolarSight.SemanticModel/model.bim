@@ -1,0 +1,2211 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DimAsset\",\"DimDate\",\"DimModel\",\"DimSensor\",\"FactGenerationDaily\",\"FactMonthlySummary\",\"FactDataQuality\",\"FactEvents\",\"FactModelEvaluation\",\"QualityIssues2107\",\"SensorDrift9068Monthly\",\"_Measures\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DaxQueryView_Desktop\",\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "FactGenerationDaily_generation_date_to_DimDate_date",
+        "fromColumn": "generation_date",
+        "fromTable": "FactGenerationDaily",
+        "toColumn": "date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "FactGenerationDaily_asset_id_to_DimAsset_asset_id",
+        "fromColumn": "asset_id",
+        "fromTable": "FactGenerationDaily",
+        "toColumn": "asset_id",
+        "toTable": "DimAsset"
+      },
+      {
+        "name": "FactDataQuality_date_to_DimDate_date",
+        "fromColumn": "date",
+        "fromTable": "FactDataQuality",
+        "toColumn": "date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "FactDataQuality_asset_id_to_DimAsset_asset_id",
+        "fromColumn": "asset_id",
+        "fromTable": "FactDataQuality",
+        "toColumn": "asset_id",
+        "toTable": "DimAsset"
+      },
+      {
+        "name": "FactEvents_event_date_to_DimDate_date",
+        "fromColumn": "event_date",
+        "fromTable": "FactEvents",
+        "toColumn": "date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "FactEvents_asset_id_to_DimAsset_asset_id",
+        "fromColumn": "asset_id",
+        "fromTable": "FactEvents",
+        "toColumn": "asset_id",
+        "toTable": "DimAsset"
+      },
+      {
+        "name": "FactModelEvaluation_date_to_DimDate_date",
+        "fromColumn": "date",
+        "fromTable": "FactModelEvaluation",
+        "toColumn": "date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "FactModelEvaluation_model_name_to_DimModel_model_name",
+        "fromColumn": "model_name",
+        "fromTable": "FactModelEvaluation",
+        "toColumn": "model_name",
+        "toTable": "DimModel"
+      },
+      {
+        "name": "1fa6e2ea-bf2c-4267-8829-152d8ec36d6d",
+        "fromColumn": "date",
+        "fromTable": "DimDate",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_9798cf94-733f-40ba-9f11-03162994a162"
+      },
+      {
+        "name": "7e77513a-81c7-46e2-b8d8-4be245764946",
+        "fromColumn": "month_start",
+        "fromTable": "FactMonthlySummary",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_bf6471ba-d07f-4fa4-af53-78c19f4d77f0"
+      }
+    ],
+    "sourceQueryCulture": "en-IN",
+    "tables": [
+      {
+        "name": "DimAsset",
+        "columns": [
+          {
+            "name": "asset_id",
+            "dataType": "int64",
+            "lineageTag": "6b6beaa0-25ed-4beb-adf5-fddbe5feb7e9",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "public_name",
+            "dataType": "string",
+            "lineageTag": "862af882-44fe-4ce9-990b-b61f98fbca0f",
+            "sourceColumn": "public_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "site_id",
+            "dataType": "int64",
+            "lineageTag": "80d2ccea-cc9e-4426-b2f2-f21a2a1ce7c6",
+            "sourceColumn": "site_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "location",
+            "dataType": "string",
+            "lineageTag": "5050d2e1-dd4f-4b63-a509-750201798d29",
+            "sourceColumn": "location",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "climate_type",
+            "dataType": "string",
+            "lineageTag": "a6a80bda-d310-480e-93ca-2e71a3be1ab8",
+            "sourceColumn": "climate_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "latitude",
+            "dataType": "double",
+            "lineageTag": "98caa0f0-9ad6-4714-a7cf-5fff5ce8105a",
+            "sourceColumn": "latitude",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "longitude",
+            "dataType": "double",
+            "lineageTag": "e8d31adc-3c5d-402d-bf02-81edcf6adf86",
+            "sourceColumn": "longitude",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "elevation_m",
+            "dataType": "double",
+            "lineageTag": "710edaae-44fc-4454-839b-d9b89d1d8eb0",
+            "sourceColumn": "elevation_m",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dc_capacity_kw",
+            "dataType": "double",
+            "lineageTag": "b1c05ccb-766f-44e8-93da-f7c1748082c4",
+            "sourceColumn": "dc_capacity_kw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mount_type",
+            "dataType": "string",
+            "lineageTag": "920ef3a8-59e5-4b9b-a34c-4c3cf957a993",
+            "sourceColumn": "mount_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tracking",
+            "dataType": "boolean",
+            "lineageTag": "db1e76b5-c564-4153-a2c8-4cc0f7631443",
+            "sourceColumn": "tracking",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tilt_deg",
+            "dataType": "double",
+            "lineageTag": "03a3ef16-2ed7-435f-a4e5-006110ef57b3",
+            "sourceColumn": "tilt_deg",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "azimuth_deg",
+            "dataType": "double",
+            "lineageTag": "3811852e-d572-444f-97d6-9137207b67d7",
+            "sourceColumn": "azimuth_deg",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_timezone_code",
+            "dataType": "string",
+            "lineageTag": "974a2d62-fc50-4a25-b12f-d5e34e2d2d6c",
+            "sourceColumn": "raw_timezone_code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "canonical_timezone",
+            "dataType": "string",
+            "lineageTag": "21071416-44e0-4df4-b134-9dc23a42b22e",
+            "sourceColumn": "canonical_timezone",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "native_resolution",
+            "dataType": "string",
+            "lineageTag": "bd547553-8c98-4729-87f0-8411701e50f7",
+            "sourceColumn": "native_resolution",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "num_metadata_channels",
+            "dataType": "int64",
+            "lineageTag": "3126565a-ab30-4328-afa0-5367b4811c63",
+            "sourceColumn": "num_metadata_channels",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "role",
+            "dataType": "string",
+            "lineageTag": "0f73ef31-75ff-40ef-84d1-5b07b21b838a",
+            "sourceColumn": "role",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "9563c33d-70b4-4b86-ad86-453576a45f3d",
+        "partitions": [
+          {
+            "name": "DimAsset-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\DimAsset.csv\"),[Delimiter=\",\", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"asset_id\", Int64.Type}, {\"public_name\", type text}, {\"site_id\", Int64.Type}, {\"location\", type text}, {\"climate_type\", type text}, {\"latitude\", type number}, {\"longitude\", type number}, {\"elevation_m\", type number}, {\"dc_capacity_kw\", type number}, {\"mount_type\", type text}, {\"tracking\", type logical}, {\"tilt_deg\", type number}, {\"azimuth_deg\", type number}, {\"raw_timezone_code\", type text}, {\"canonical_timezone\", type text}, {\"native_resolution\", type text}, {\"num_metadata_channels\", Int64.Type}, {\"role\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDate",
+        "columns": [
+          {
+            "name": "date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "14c9de98-877c-46be-8320-7c78da1ec169",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_9798cf94-733f-40ba-9f11-03162994a162"
+                },
+                "isDefault": true,
+                "relationship": "1fa6e2ea-bf2c-4267-8829-152d8ec36d6d"
+              }
+            ]
+          },
+          {
+            "name": "date_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "07f781a0-65d7-4f53-b71c-a46a9b2af2fe",
+            "sourceColumn": "date_key",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "c15e9e38-d9f5-48b9-a571-fba4b57cffe5",
+            "sourceColumn": "year",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "69d39a1a-c1d1-4d90-b211-1f26c45854aa",
+            "sourceColumn": "quarter",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "3862c0ad-011e-4f72-873d-4314818580a2",
+            "sourceColumn": "month",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "lineageTag": "d9e45cf5-bb7c-433b-9d55-a2287b2b58d4",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year_month",
+            "dataType": "string",
+            "lineageTag": "e3f0bd27-41c5-46bd-ae4d-59dff6be84b2",
+            "sourceColumn": "year_month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "9e8d64ab-37b0-4d2f-9fbd-6ecdd9d9a2b2",
+            "sourceColumn": "day",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "day_of_week",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "20546a9c-1976-4a21-8dad-05821d5fd28c",
+            "sourceColumn": "day_of_week",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "day_name",
+            "dataType": "string",
+            "lineageTag": "9b8143db-04d3-4d9d-9cf4-f52b5f77f5c7",
+            "sourceColumn": "day_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_weekend",
+            "dataType": "boolean",
+            "lineageTag": "f12f02bc-c376-402d-b601-6eb5ac2186cf",
+            "sourceColumn": "is_weekend",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "e848d099-fd29-42e7-a349-2b8b57a7d773",
+        "partitions": [
+          {
+            "name": "DimDate-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\DimDate.csv\"),[Delimiter=\",\", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"date\", type date}, {\"date_key\", Int64.Type}, {\"year\", Int64.Type}, {\"quarter\", Int64.Type}, {\"month\", Int64.Type}, {\"month_name\", type text}, {\"year_month\", type text}, {\"day\", Int64.Type}, {\"day_of_week\", Int64.Type}, {\"day_name\", type text}, {\"is_weekend\", type logical}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimModel",
+        "columns": [
+          {
+            "name": "model_name",
+            "dataType": "string",
+            "lineageTag": "9a1b15b1-1616-4577-9f0f-f3c0092e849d",
+            "sourceColumn": "model_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_family",
+            "dataType": "string",
+            "lineageTag": "ab42bd4f-852d-455a-a365-42aa1a7fa649",
+            "sourceColumn": "model_family",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "description",
+            "dataType": "string",
+            "lineageTag": "b5f1dedc-f5ef-4afc-9ca1-f2fe083829ff",
+            "sourceColumn": "description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "uses_target_fitting",
+            "dataType": "boolean",
+            "lineageTag": "236fca58-167f-4edc-85af-a400f2a027b6",
+            "sourceColumn": "uses_target_fitting",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "train_cutoff_date",
+            "dataType": "string",
+            "lineageTag": "dc941639-3db2-4c5f-ba07-0e415f684c3d",
+            "sourceColumn": "train_cutoff_date",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3fa00604-c2f2-4f28-8527-06e799e1fdc3",
+        "partitions": [
+          {
+            "name": "DimModel-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\DimModel.csv\"),[Delimiter=\",\", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"model_name\", type text}, {\"model_family\", type text}, {\"description\", type text}, {\"uses_target_fitting\", type logical}, {\"train_cutoff_date\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimSensor",
+        "columns": [
+          {
+            "name": "sensor_id",
+            "dataType": "string",
+            "lineageTag": "bca46e29-fd43-486a-badf-d7d22851efde",
+            "sourceColumn": "sensor_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "asset_id",
+            "dataType": "int64",
+            "lineageTag": "d65c590c-448c-40f3-9625-3ec5d0dfc3b4",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "metric_id",
+            "dataType": "int64",
+            "lineageTag": "511af08e-2c5a-4ab6-aaeb-4fd138f1593c",
+            "sourceColumn": "metric_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_sensor_name",
+            "dataType": "string",
+            "lineageTag": "377f5a21-02a5-4104-a69b-3bd521767f10",
+            "sourceColumn": "source_sensor_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "common_name",
+            "dataType": "string",
+            "lineageTag": "65a9632b-ebf1-4db3-afa8-89e4f0da33ee",
+            "sourceColumn": "common_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_unit",
+            "dataType": "string",
+            "lineageTag": "fc11bcb5-9e4f-4238-8592-10e422771259",
+            "sourceColumn": "source_unit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "canonical_unit",
+            "dataType": "string",
+            "lineageTag": "c12e4143-70db-4bbf-9309-01826c1a1382",
+            "sourceColumn": "canonical_unit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "whole_or_part",
+            "dataType": "double",
+            "lineageTag": "b30efdfc-f0a4-4df6-b2cc-efb0ab6aa17e",
+            "sourceColumn": "whole_or_part",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "8e295933-7b56-4d4f-ad59-ccd637e55153",
+        "partitions": [
+          {
+            "name": "DimSensor-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\DimSensor.csv\"),[Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"sensor_id\", type text}, {\"asset_id\", Int64.Type}, {\"metric_id\", Int64.Type}, {\"source_sensor_name\", type text}, {\"common_name\", type text}, {\"source_unit\", type text}, {\"canonical_unit\", type text}, {\"whole_or_part\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactGenerationDaily",
+        "columns": [
+          {
+            "name": "asset_id",
+            "dataType": "int64",
+            "lineageTag": "b9378b5f-8577-4637-a5a2-d95320485a79",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "public_name",
+            "dataType": "string",
+            "lineageTag": "19de2b4d-b1c0-4eea-b724-bc93aa661293",
+            "sourceColumn": "public_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dc_capacity_kw",
+            "dataType": "double",
+            "lineageTag": "a9ef46b2-485a-4c4d-be52-1a0ab243fb07",
+            "sourceColumn": "dc_capacity_kw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "generation_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "85786393-2684-47b6-8e4e-9e0138a67c9c",
+            "sourceColumn": "generation_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_intervals",
+            "dataType": "int64",
+            "lineageTag": "656b1693-e118-49b1-9f77-81285ea21265",
+            "sourceColumn": "total_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "valid_intervals",
+            "dataType": "double",
+            "lineageTag": "f43fe1ce-9bc6-469b-848b-a9460af386f6",
+            "sourceColumn": "valid_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "data_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "19087c96-7306-436f-8ef3-d1af5603ba01",
+            "sourceColumn": "data_coverage_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual_energy_kwh",
+            "dataType": "double",
+            "lineageTag": "9e6efcbb-d729-4740-8cc0-6df99c64fb74",
+            "sourceColumn": "actual_energy_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "matched_actual_energy_kwh",
+            "dataType": "double",
+            "lineageTag": "95eee941-08b1-4d1c-9510-832230df6cc1",
+            "sourceColumn": "matched_actual_energy_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expected_energy_kwh",
+            "dataType": "double",
+            "lineageTag": "eeec4896-e4e2-4fba-8221-90c62f83e961",
+            "sourceColumn": "expected_energy_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "energy_deviation_kwh",
+            "dataType": "double",
+            "lineageTag": "1a7e3a6e-f0d6-43e4-86a3-a77994b6ceda",
+            "sourceColumn": "energy_deviation_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "energy_deviation_pct",
+            "dataType": "double",
+            "lineageTag": "81ca53b4-0d91-4605-a885-e11d8512933b",
+            "sourceColumn": "energy_deviation_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "specific_yield_kwh_per_kwp",
+            "dataType": "double",
+            "lineageTag": "d5f0fc80-ef60-4c2e-8539-7a689beaa95e",
+            "sourceColumn": "specific_yield_kwh_per_kwp",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_poa_wm2",
+            "dataType": "double",
+            "lineageTag": "e1e09dfb-9121-444d-aef1-f2fd6ad5d6b3",
+            "sourceColumn": "avg_poa_wm2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "max_poa_wm2",
+            "dataType": "double",
+            "lineageTag": "35cfc500-0ed6-452a-85e6-9fe977156fd6",
+            "sourceColumn": "max_poa_wm2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_ambient_temp_c",
+            "dataType": "double",
+            "lineageTag": "2222d9f6-2184-4327-979e-bd8a4e4e7661",
+            "sourceColumn": "avg_ambient_temp_c",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_wind_speed_ms",
+            "dataType": "double",
+            "lineageTag": "0f12bd5d-0806-4bca-80c1-0075d58c3d97",
+            "sourceColumn": "avg_wind_speed_ms",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rolling_7d_actual_energy_kwh",
+            "dataType": "double",
+            "lineageTag": "11b9dad1-75af-4e39-bc08-4f750fadc7ba",
+            "sourceColumn": "rolling_7d_actual_energy_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "daily_status",
+            "dataType": "string",
+            "lineageTag": "3f4375ae-84cf-4793-97e6-07d67eee88f2",
+            "sourceColumn": "daily_status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "46f8d0c6-9d10-413e-b68b-4073a4355ce5",
+        "partitions": [
+          {
+            "name": "FactGenerationDaily-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\FactGenerationDaily.csv\"),[Delimiter=\",\", Columns=19, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"asset_id\", Int64.Type}, {\"public_name\", type text}, {\"dc_capacity_kw\", type number}, {\"generation_date\", type date}, {\"total_intervals\", Int64.Type}, {\"valid_intervals\", type number}, {\"data_coverage_pct\", type number}, {\"actual_energy_kwh\", type number}, {\"matched_actual_energy_kwh\", type number}, {\"expected_energy_kwh\", type number}, {\"energy_deviation_kwh\", type number}, {\"energy_deviation_pct\", type number}, {\"specific_yield_kwh_per_kwp\", type number}, {\"avg_poa_wm2\", type number}, {\"max_poa_wm2\", type number}, {\"avg_ambient_temp_c\", type number}, {\"avg_wind_speed_ms\", type number}, {\"rolling_7d_actual_energy_kwh\", type number}, {\"daily_status\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactMonthlySummary",
+        "columns": [
+          {
+            "name": "asset_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "b5157322-1fad-4611-996f-f21001886f1c",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "month_start",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "823428c6-2f77-43cd-91e6-5160226bbcf4",
+            "sourceColumn": "month_start",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_bf6471ba-d07f-4fa4-af53-78c19f4d77f0"
+                },
+                "isDefault": true,
+                "relationship": "7e77513a-81c7-46e2-b8d8-4be245764946"
+              }
+            ]
+          },
+          {
+            "name": "days_in_period",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "192b0488-8de9-4aad-865a-0016da1f00ac",
+            "sourceColumn": "days_in_period",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "actual_energy_kwh",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "544e6522-2bf1-4ea8-9286-8e6805854a96",
+            "sourceColumn": "actual_energy_kwh",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "matched_actual_energy_kwh",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "f9fde974-ce9a-46f4-8d55-c61558aef9d4",
+            "sourceColumn": "matched_actual_energy_kwh",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "expected_energy_kwh",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "7e046e74-b36a-4201-8894-68d89218eccb",
+            "sourceColumn": "expected_energy_kwh",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "energy_deviation_kwh",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "cb53bb50-e616-4659-8181-efc9c4e5b21a",
+            "sourceColumn": "energy_deviation_kwh",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "energy_deviation_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "d3ae9417-9936-4be5-9d9d-a5f31af948a8",
+            "sourceColumn": "energy_deviation_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_data_coverage_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "356619bd-0da8-41c5-b5d4-4b578ba60698",
+            "sourceColumn": "avg_data_coverage_pct",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "avg_ambient_temp_c",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "68fff848-bf81-45bf-a545-89c05337a36b",
+            "sourceColumn": "avg_ambient_temp_c",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "prev_month_actual_kwh",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "ea928114-ac02-4989-b10e-fcc9ed56c152",
+            "sourceColumn": "prev_month_actual_kwh",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "mom_change_pct",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "d3c85099-d57d-4246-ac88-6210503029f3",
+            "sourceColumn": "mom_change_pct",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "251804f1-7106-456d-9a92-720723804631",
+        "partitions": [
+          {
+            "name": "FactMonthlySummary-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\FactMonthlySummary.csv\"),[Delimiter=\",\", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"asset_id\", Int64.Type}, {\"month_start\", type date}, {\"days_in_period\", Int64.Type}, {\"actual_energy_kwh\", type number}, {\"matched_actual_energy_kwh\", type number}, {\"expected_energy_kwh\", type number}, {\"energy_deviation_kwh\", type number}, {\"energy_deviation_pct\", type number}, {\"avg_data_coverage_pct\", type number}, {\"avg_ambient_temp_c\", type number}, {\"prev_month_actual_kwh\", type number}, {\"mom_change_pct\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactDataQuality",
+        "columns": [
+          {
+            "name": "asset_id",
+            "dataType": "int64",
+            "lineageTag": "db800e82-1887-4db3-81dc-eae2932f9c45",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "34ee28c4-3a6d-41ad-90ac-f953f0741eef",
+            "sourceColumn": "date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expected_intervals",
+            "dataType": "int64",
+            "lineageTag": "c384a858-a1f9-420a-a265-75381a267645",
+            "sourceColumn": "expected_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "valid_intervals",
+            "dataType": "int64",
+            "lineageTag": "9559653c-1e9a-495d-b747-1880d20cdff0",
+            "sourceColumn": "valid_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "missing_power_intervals",
+            "dataType": "int64",
+            "lineageTag": "cbaa6d1f-7977-4ad9-80d5-46750870f088",
+            "sourceColumn": "missing_power_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "missing_poa_intervals",
+            "dataType": "int64",
+            "lineageTag": "fd72b536-337a-4783-b84e-e3105540a5b0",
+            "sourceColumn": "missing_poa_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "missing_temp_intervals",
+            "dataType": "int64",
+            "lineageTag": "6bdc467c-3c4e-4929-88ef-d317b92ac3f1",
+            "sourceColumn": "missing_temp_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "missing_wind_intervals",
+            "dataType": "int64",
+            "lineageTag": "19a8bde3-67a0-4000-a36f-1e20faf3da00",
+            "sourceColumn": "missing_wind_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "power_out_of_range",
+            "dataType": "int64",
+            "lineageTag": "d81992c3-8651-46ef-964e-9a1df278120d",
+            "sourceColumn": "power_out_of_range",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "poa_out_of_range",
+            "dataType": "int64",
+            "lineageTag": "de053d43-1592-44a6-a3fa-fcef6ac2454d",
+            "sourceColumn": "poa_out_of_range",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "poa_clamped_1400",
+            "dataType": "int64",
+            "lineageTag": "5ca6c72c-d66b-42c3-a9dd-3f6728de11ee",
+            "sourceColumn": "poa_clamped_1400",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "stuck_power_intervals",
+            "dataType": "int64",
+            "lineageTag": "08e6cb04-f93c-46d6-800e-887f4b808934",
+            "sourceColumn": "stuck_power_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "stuck_poa_intervals",
+            "dataType": "int64",
+            "lineageTag": "12d9d194-2b70-45c0-8f43-f8ffc8143684",
+            "sourceColumn": "stuck_poa_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "night_gen_intervals",
+            "dataType": "int64",
+            "lineageTag": "2e46b789-076e-4d86-bab5-8b3d9f548751",
+            "sourceColumn": "night_gen_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "daylight_zero_gen_intervals",
+            "dataType": "int64",
+            "lineageTag": "c4e09eab-faec-418d-a1a9-77b048ec7f2d",
+            "sourceColumn": "daylight_zero_gen_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "data_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "daed1bcb-7b91-4127-bd18-a110d71e4cd4",
+            "sourceColumn": "data_coverage_pct",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "1f9d29a2-a423-493d-adc5-c6d0f66a31ea",
+        "partitions": [
+          {
+            "name": "FactDataQuality-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\FactDataQuality.csv\"),[Delimiter=\",\", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"asset_id\", Int64.Type}, {\"date\", type date}, {\"expected_intervals\", Int64.Type}, {\"valid_intervals\", Int64.Type}, {\"missing_power_intervals\", Int64.Type}, {\"missing_poa_intervals\", Int64.Type}, {\"missing_temp_intervals\", Int64.Type}, {\"missing_wind_intervals\", Int64.Type}, {\"power_out_of_range\", Int64.Type}, {\"poa_out_of_range\", Int64.Type}, {\"poa_clamped_1400\", Int64.Type}, {\"stuck_power_intervals\", Int64.Type}, {\"stuck_poa_intervals\", Int64.Type}, {\"night_gen_intervals\", Int64.Type}, {\"daylight_zero_gen_intervals\", Int64.Type}, {\"data_coverage_pct\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactEvents",
+        "columns": [
+          {
+            "name": "event_id",
+            "dataType": "string",
+            "lineageTag": "e58996c0-09b7-4243-9b58-a2b353ed3cfc",
+            "sourceColumn": "event_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "asset_id",
+            "dataType": "int64",
+            "lineageTag": "1ada9599-15df-465d-9715-947cd5d51f53",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "public_name",
+            "dataType": "string",
+            "lineageTag": "80277c36-9b3e-4fb6-9491-635f35dee3cd",
+            "sourceColumn": "public_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "location",
+            "dataType": "string",
+            "lineageTag": "627c991e-4484-41ae-87fe-82fbe4d531bd",
+            "sourceColumn": "location",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "start_time",
+            "dataType": "string",
+            "lineageTag": "7042c3a4-ebac-4992-8386-2a46ad80c20e",
+            "sourceColumn": "start_time",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "end_time",
+            "dataType": "string",
+            "lineageTag": "d57393bb-cf99-4804-8181-591551056aba",
+            "sourceColumn": "end_time",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "event_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "5b530f9b-d9f9-4020-b13a-d410bb04f771",
+            "sourceColumn": "event_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "duration_hours",
+            "dataType": "double",
+            "lineageTag": "d1b58f4f-73c8-45ab-a6da-dcd4c22b5ea6",
+            "sourceColumn": "duration_hours",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual_energy_kwh",
+            "dataType": "double",
+            "lineageTag": "71bead1a-e700-4382-b668-0bd6eaf23920",
+            "sourceColumn": "actual_energy_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expected_energy_kwh",
+            "dataType": "double",
+            "lineageTag": "70f90ef6-2ab8-4e79-ad71-8a4eb87e01a3",
+            "sourceColumn": "expected_energy_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "energy_deviation_kwh",
+            "dataType": "double",
+            "lineageTag": "d16fc918-f56c-4397-a076-37db36b0cc1a",
+            "sourceColumn": "energy_deviation_kwh",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rel_deviation_pct",
+            "dataType": "double",
+            "lineageTag": "ca31d340-dbca-4ac7-ae75-64ca49416755",
+            "sourceColumn": "rel_deviation_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_poa_wm2",
+            "dataType": "double",
+            "lineageTag": "9fdc6cac-22fc-4085-a77a-a5d4a53e124b",
+            "sourceColumn": "avg_poa_wm2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_ambient_temp_c",
+            "dataType": "double",
+            "lineageTag": "10dbc583-dffd-43f1-979c-1e2f72859755",
+            "sourceColumn": "avg_ambient_temp_c",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "severity",
+            "dataType": "string",
+            "lineageTag": "6a82f418-50ed-460e-bf9e-1fad076ca787",
+            "sourceColumn": "severity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "data_quality_status",
+            "dataType": "string",
+            "lineageTag": "9d815477-be7d-44ed-a0a3-ae643e02d35e",
+            "sourceColumn": "data_quality_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_confidence",
+            "dataType": "string",
+            "lineageTag": "e7f88f05-09b7-4ceb-bb0b-d18ac1ccb747",
+            "sourceColumn": "evidence_confidence",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "investigation_status",
+            "dataType": "string",
+            "lineageTag": "e2c60268-831e-4441-bb9c-e6b00d764cd2",
+            "sourceColumn": "investigation_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day_data_coverage_pct",
+            "dataType": "double",
+            "lineageTag": "1ac9834e-d280-4953-825a-abd42ab4e065",
+            "sourceColumn": "day_data_coverage_pct",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "6c35b720-eee4-4faf-b71f-761f5c5259b0",
+        "partitions": [
+          {
+            "name": "FactEvents-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\FactEvents.csv\"),[Delimiter=\",\", Columns=19, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"event_id\", type text}, {\"asset_id\", Int64.Type}, {\"public_name\", type text}, {\"location\", type text}, {\"start_time\", type text}, {\"end_time\", type text}, {\"event_date\", type date}, {\"duration_hours\", type number}, {\"actual_energy_kwh\", type number}, {\"expected_energy_kwh\", type number}, {\"energy_deviation_kwh\", type number}, {\"rel_deviation_pct\", type number}, {\"avg_poa_wm2\", type number}, {\"avg_ambient_temp_c\", type number}, {\"severity\", type text}, {\"data_quality_status\", type text}, {\"evidence_confidence\", type text}, {\"investigation_status\", type text}, {\"day_data_coverage_pct\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactModelEvaluation",
+        "columns": [
+          {
+            "name": "asset_id",
+            "dataType": "int64",
+            "lineageTag": "acc4dfe1-951e-49ec-b8ac-da8a3686b709",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "timestamp_local",
+            "dataType": "string",
+            "lineageTag": "8b61c5f4-e9f5-404e-bf85-2a68629fd655",
+            "sourceColumn": "timestamp_local",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "c4c42151-5e24-49e9-8f5d-04eb9e11873f",
+            "sourceColumn": "date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "poa_bin",
+            "dataType": "string",
+            "lineageTag": "493b8a11-d3b0-43fd-be7f-15656ab71659",
+            "sourceColumn": "poa_bin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "poa_irradiance_wm2",
+            "dataType": "double",
+            "lineageTag": "9000601e-1db5-44fa-b16c-d2f6140a94cf",
+            "sourceColumn": "poa_irradiance_wm2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ac_power_kw",
+            "dataType": "double",
+            "lineageTag": "d046dd84-c589-436e-b56f-eab48021e7f9",
+            "sourceColumn": "ac_power_kw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model_name",
+            "dataType": "string",
+            "lineageTag": "0f0ffc92-6fc7-472b-a759-e3e8cd7ebe21",
+            "sourceColumn": "model_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "predicted_kw",
+            "dataType": "double",
+            "lineageTag": "bb0526b3-3571-4bc9-a261-af01a177db82",
+            "sourceColumn": "predicted_kw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "prediction_error",
+            "dataType": "double",
+            "lineageTag": "60d1a5f2-d43f-474b-b20f-efd995fd04a8",
+            "sourceColumn": "prediction_error",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "absolute_error",
+            "dataType": "double",
+            "lineageTag": "5d82a90b-dac2-4938-879d-f5e8f569c031",
+            "sourceColumn": "absolute_error",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "db298f64-0919-4458-99d1-b705fc4eefe0",
+        "partitions": [
+          {
+            "name": "FactModelEvaluation-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\FactModelEvaluation.csv\"),[Delimiter=\",\", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"asset_id\", Int64.Type}, {\"timestamp_local\", type text}, {\"date\", type date}, {\"poa_bin\", type text}, {\"poa_irradiance_wm2\", type number}, {\"ac_power_kw\", type number}, {\"model_name\", type text}, {\"predicted_kw\", type number}, {\"prediction_error\", type number}, {\"absolute_error\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "QualityIssues2107",
+        "columns": [
+          {
+            "name": "asset_id",
+            "dataType": "int64",
+            "lineageTag": "87970a72-3daf-40ca-b91f-c10fe704ff75",
+            "sourceColumn": "asset_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rule_code",
+            "dataType": "string",
+            "lineageTag": "d123da4c-6a1d-47c6-a77b-723daf8886a5",
+            "sourceColumn": "rule_code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "severity",
+            "dataType": "string",
+            "lineageTag": "98168d88-d34e-4576-9e49-99cea03261de",
+            "sourceColumn": "severity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "description",
+            "dataType": "string",
+            "lineageTag": "f6fe7675-31c3-43a7-9874-984b10594e34",
+            "sourceColumn": "description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "flagged_intervals",
+            "dataType": "int64",
+            "lineageTag": "6c3282a9-b29d-4b5d-b8d5-04d1dfd984e3",
+            "sourceColumn": "flagged_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_intervals",
+            "dataType": "int64",
+            "lineageTag": "5f6686ed-3a18-484f-af1b-d2c2a70a7b7e",
+            "sourceColumn": "total_intervals",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pct_of_intervals",
+            "dataType": "double",
+            "lineageTag": "eb949b25-0355-4b80-a5c3-1ee1c6af9602",
+            "sourceColumn": "pct_of_intervals",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "08232bca-f29e-499b-947e-bab7a4f5a9f5",
+        "partitions": [
+          {
+            "name": "QualityIssues2107-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\QualityIssues2107.csv\"),[Delimiter=\",\", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"asset_id\", Int64.Type}, {\"rule_code\", type text}, {\"severity\", type text}, {\"description\", type text}, {\"flagged_intervals\", Int64.Type}, {\"total_intervals\", Int64.Type}, {\"pct_of_intervals\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SensorDrift9068Monthly",
+        "columns": [
+          {
+            "name": "month",
+            "dataType": "string",
+            "lineageTag": "84ec1b89-9a56-46ea-be12-11611ddec383",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "obs_count",
+            "dataType": "int64",
+            "lineageTag": "a1607ebc-d13b-456f-a33b-ba3f488c246f",
+            "sourceColumn": "obs_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mean_diff_wm2",
+            "dataType": "double",
+            "lineageTag": "a9802dee-8da5-4efb-a108-2e146e3ac5e2",
+            "sourceColumn": "mean_diff_wm2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mae_wm2",
+            "dataType": "double",
+            "lineageTag": "9eebdbe4-586e-4025-90b4-7ea58fa7f27c",
+            "sourceColumn": "mae_wm2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "median_rel_diff_pct",
+            "dataType": "double",
+            "lineageTag": "6cdaacaf-b81e-4af1-bdc6-efa44e6a981a",
+            "sourceColumn": "median_rel_diff_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pct_gt_5pct_diff",
+            "dataType": "double",
+            "lineageTag": "ab9e7e4b-0f32-4713-80e0-c16f27beb6d1",
+            "sourceColumn": "pct_gt_5pct_diff",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b4fcdce5-d440-4b88-8925-f503a475b482",
+        "partitions": [
+          {
+            "name": "SensorDrift9068Monthly-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"E:\\\\project\\\\Intern2\\\\Data anlytic proj1\\\\data\\\\exports\\\\powerbi\\\\SensorDrift9068Monthly.csv\"),[Delimiter=\",\", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"month\", type text}, {\"obs_count\", Int64.Type}, {\"mean_diff_wm2\", type number}, {\"mae_wm2\", type number}, {\"median_rel_diff_pct\", type number}, {\"pct_gt_5pct_diff\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Placeholder",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "012c2701-1f16-4c40-b5c2-5519f3848f8b",
+            "sourceColumn": "Placeholder",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "9c8d9b08-10ea-4fe3-959f-352a0ea6c50d",
+        "measures": [
+          {
+            "name": "Actual Energy (kWh)",
+            "expression": "SUM(FactGenerationDaily[actual_energy_kwh])",
+            "formatString": "#,0.0",
+            "lineageTag": "1c0f4868-d1cb-4e7b-a198-3e8d458231f9"
+          },
+          {
+            "name": "Matched Actual Energy (kWh)",
+            "expression": "SUM(FactGenerationDaily[matched_actual_energy_kwh])",
+            "formatString": "#,0.0",
+            "lineageTag": "11c2a266-239d-411f-a7b6-0a118851adda"
+          },
+          {
+            "name": "Expected Energy (kWh)",
+            "expression": "SUM(FactGenerationDaily[expected_energy_kwh])",
+            "formatString": "#,0.0",
+            "lineageTag": "b8cfc35a-ad2e-4677-87a4-fa9b194cf901"
+          },
+          {
+            "name": "Energy Deviation (kWh)",
+            "expression": "[Matched Actual Energy (kWh)] - [Expected Energy (kWh)]",
+            "formatString": "#,0.0",
+            "lineageTag": "88808164-3e69-46d7-95f1-8461fd930103"
+          },
+          {
+            "name": "Energy Deviation %",
+            "expression": "DIVIDE([Energy Deviation (kWh)], [Expected Energy (kWh)])",
+            "formatString": "0.0%",
+            "lineageTag": "58c17527-e0e0-42f0-a784-996825a8989f"
+          },
+          {
+            "name": "DC Capacity (kWp)",
+            "expression": "SUM(DimAsset[dc_capacity_kw])",
+            "formatString": "#,0.0",
+            "lineageTag": "84016ba6-aa63-45bb-8cbc-ab2cf4f191e0"
+          },
+          {
+            "name": "Specific Yield",
+            "expression": "DIVIDE([Actual Energy (kWh)], [DC Capacity (kWp)])",
+            "formatString": "0.00",
+            "lineageTag": "8f29ecc5-bcce-462d-a418-6e34c330c96c"
+          },
+          {
+            "name": "Rolling 7D Energy (kWh)",
+            "expression": "AVERAGEX(DATESINPERIOD(DimDate[date], MAX(DimDate[date]), -7, DAY), [Actual Energy (kWh)])",
+            "formatString": "#,0.0",
+            "lineageTag": "8a50eb58-6ece-4540-b5f0-b68d34e37e22"
+          },
+          {
+            "name": "Prev Month Energy (kWh)",
+            "expression": "CALCULATE([Actual Energy (kWh)], DATEADD(DimDate[date], -1, MONTH))",
+            "formatString": "#,0.0",
+            "lineageTag": "2511917b-1e16-4662-b720-0ff5cec337bc"
+          },
+          {
+            "name": "MoM Energy Change %",
+            "expression": "DIVIDE([Actual Energy (kWh)] - [Prev Month Energy (kWh)], [Prev Month Energy (kWh)])",
+            "formatString": "0.0%",
+            "lineageTag": "0bc1809c-ccb5-498a-98d4-ed2a2e596627"
+          },
+          {
+            "name": "YTD Actual Energy (kWh)",
+            "expression": "TOTALYTD([Actual Energy (kWh)], DimDate[date])",
+            "formatString": "#,0.0",
+            "lineageTag": "5615a749-0b68-48da-803d-d74eeb7a16f0"
+          },
+          {
+            "name": "Valid Intervals",
+            "expression": "SUM(FactDataQuality[valid_intervals])",
+            "formatString": "#,0",
+            "lineageTag": "07fff7f4-da04-4f9f-b5e5-b97a81504a47"
+          },
+          {
+            "name": "Expected Intervals",
+            "expression": "SUM(FactDataQuality[expected_intervals])",
+            "formatString": "#,0",
+            "lineageTag": "7ba0ceda-f8a0-477b-abf1-efe4d314bc86"
+          },
+          {
+            "name": "Data Coverage %",
+            "expression": "DIVIDE([Valid Intervals], [Expected Intervals])",
+            "formatString": "0.0%",
+            "lineageTag": "70d79f0e-da2e-46d2-9808-33aa736775b5"
+          },
+          {
+            "name": "Total Events",
+            "expression": "DISTINCTCOUNT(FactEvents[event_id])",
+            "formatString": "#,0",
+            "lineageTag": "1f678da0-6b15-4369-8d17-10297dfec467"
+          },
+          {
+            "name": "High Severity Events",
+            "expression": "CALCULATE([Total Events], FactEvents[severity] = \"high\")",
+            "formatString": "#,0",
+            "lineageTag": "a8fc5d04-337d-47c8-ad7b-667816912de0"
+          },
+          {
+            "name": "Event Shortfall (kWh)",
+            "expression": "SUM(FactEvents[energy_deviation_kwh])",
+            "formatString": "#,0.0",
+            "lineageTag": "12c61424-88af-44ba-8ef4-4a43bce5d1e7"
+          },
+          {
+            "name": "Model MAE (kW)",
+            "expression": "AVERAGE(FactModelEvaluation[absolute_error])",
+            "formatString": "0.00",
+            "lineageTag": "01976c61-14fd-4668-8bff-12d5e21373af"
+          },
+          {
+            "name": "Model Bias (kW)",
+            "expression": "AVERAGE(FactModelEvaluation[prediction_error])",
+            "formatString": "0.00",
+            "lineageTag": "d8413428-1bcb-41c7-9263-124ad02cf3e3"
+          },
+          {
+            "name": "Model RMSE (kW)",
+            "expression": "SQRT(AVERAGEX(FactModelEvaluation, FactModelEvaluation[prediction_error] ^ 2))",
+            "formatString": "0.00",
+            "lineageTag": "6651838b-bf3f-426f-9b55-e159202c20d4"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures-partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = #table(type table [Placeholder = text], {{\"measures\"}})",
+                "in",
+                "    Source"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DateTableTemplate_dbb79ca3-c110-4678-8917-6b5cd88396d8",
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "b8e3354e-e1ff-45f1-ad45-543d1b3bcb2b",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "38a48a12-aed1-4128-8ab2-7865cdfb0039",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "07fba7e2-28b9-4957-8816-2e2d7dd725a1",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "47289a9d-e597-4d6f-857d-846519c40b76",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "678dff56-4d22-44d8-a04b-bc6c1845225a",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "d4f56e70-415e-412a-8027-f45f40c35851",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "cddefa13-9ecf-440f-95b8-40dd34702e0b",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "431bca01-46c2-4ada-acc0-d984245adab3",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "4b78e6c1-c7ca-4e5d-aec7-3936901876fe",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "2486dcab-d897-4a20-bca6-38edc0aac413",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "31d58516-9306-4298-976e-535e679b638e",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "112ff214-3de4-4567-9e2a-3f79a32e6db3"
+          }
+        ],
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "f016758f-6075-4219-a526-c8cdc907d830",
+        "partitions": [
+          {
+            "name": "DateTableTemplate_dbb79ca3-c110-4678-8917-6b5cd88396d8",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_9798cf94-733f-40ba-9f11-03162994a162",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "70fc76da-ccc2-4f7f-9f59-d3690592765a",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "c004f4fb-11d3-42a1-9d0a-47792b11f7c5",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "2227df20-18c8-4870-af25-91cfa5839170",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "a932e8a5-87d8-4153-a612-866c6410d387",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "2d0876e0-7459-43cf-8619-57f673054fed",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "caa9ce62-7285-4eb7-b397-6f50a1382cda",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "5d15d9d2-5f02-4211-875c-8ff72cb63417",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "7a51581c-f9a4-408d-899b-75df911369b6",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "7022dcb5-48ca-48a3-81fc-48607701ae7d",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "b60375c3-9057-40ff-8c3c-7ee43f4d64dd",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "18edb4f3-6b9a-4d54-8653-a6e89be65958",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "f998c18b-1019-441e-be0c-6b86f8085281"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "6e189ede-2601-4863-83d2-5173c19acdea",
+        "partitions": [
+          {
+            "name": "LocalDateTable_9798cf94-733f-40ba-9f11-03162994a162",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('DimDate'[date])), 1, 1), Date(Year(MAX('DimDate'[date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      },
+      {
+        "name": "LocalDateTable_bf6471ba-d07f-4fa4-af53-78c19f4d77f0",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "b243795f-3ba9-4d30-8189-4865d90ead95",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "1cce55da-8108-4574-bdfa-826a0cce00a3",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "097ab09c-1772-4893-8ec8-3bdfaff79d7d",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "7b9ff20a-fd00-47ce-bf1c-f538247955c3",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "85295d15-1ea1-4a99-b52f-4b4b4d162cc4",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "02d30c61-786f-47b7-80d1-87b20ac642a1",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "ac7b41d5-c82a-4695-9aec-c2997f159b49",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "fc061dbe-1b75-46c5-a9d6-96910b37339f",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "14b88974-e92c-493f-84ef-1caf88c8be00",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "26bfba2d-1eff-42e5-bb1f-7d8a0306719d",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "818ae692-7dd2-45ef-a9c0-367257cd79a0",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "cb2bf63d-6364-42da-bc48-0061859c1711"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "ef1122ba-1412-4f5a-ab29-d2d7f15e0419",
+        "partitions": [
+          {
+            "name": "LocalDateTable_bf6471ba-d07f-4fa4-af53-78c19f4d77f0",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('FactMonthlySummary'[month_start])), 1, 1), Date(Year(MAX('FactMonthlySummary'[month_start])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      }
+    ]
+  }
+}

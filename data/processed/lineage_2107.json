@@ -1,0 +1,53 @@
+{
+  "meter_raw_rows": 339408,
+  "irradiance_raw_rows": 709883,
+  "environment_raw_rows": 305319,
+  "meter_duplicates": 29179,
+  "irradiance_duplicates": 105786,
+  "environment_duplicates": 67178,
+  "unit_conversions": [
+    {
+      "source_column": "meter_revenue_grade_ac_output_meter_149578",
+      "metric_id": "149578",
+      "canonical_column": "ac_power_kw",
+      "source_unit": "kw",
+      "canonical_unit": "kW",
+      "converted": true
+    },
+    {
+      "source_column": "poa_irradiance_o_149574",
+      "metric_id": "149574",
+      "canonical_column": "poa_irradiance_wm2",
+      "source_unit": "W/m^2",
+      "canonical_unit": "W/m2",
+      "converted": true
+    },
+    {
+      "source_column": "ambient_temperature_o_149575",
+      "metric_id": "149575",
+      "canonical_column": "ambient_temp_c",
+      "source_unit": "F",
+      "canonical_unit": "C",
+      "converted": true
+    },
+    {
+      "source_column": "wind_speed_o_149576",
+      "metric_id": "149576",
+      "canonical_column": "wind_speed_ms",
+      "source_unit": "mph",
+      "canonical_unit": "m/s",
+      "converted": true
+    },
+    {
+      "source_column": "wind_direction_o_149577",
+      "metric_id": "149577",
+      "canonical_column": "wind_direction_deg",
+      "source_unit": "degree",
+      "canonical_unit": "deg",
+      "converted": true
+    }
+  ],
+  "canonical_rows": 315551,
+  "date_start": "2017-01-01 00:15:00",
+  "date_end": "2025-12-31 23:45:00"
+}

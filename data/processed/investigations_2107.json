@@ -1,0 +1,254 @@
+[
+  {
+    "event_id": "EVT-2107-0001",
+    "asset_id": "2107",
+    "start_time": "2018-03-14 16:15:00",
+    "end_time": "2018-03-14 17:00:00",
+    "severity": "medium",
+    "energy_deviation_kwh": -326.5,
+    "rel_deviation_pct": -67.05,
+    "evidence_confidence": "medium",
+    "summary": "During 2018-03-14 16:15:00 to 2018-03-14 17:00:00 (1.0 h), System 2107 generated 160.5 kWh against a pvlib estimate of 487.0 kWh (deviation: -326.5 kWh, -67.0%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 160.48 kWh vs expected 486.98 kWh (-67.05%) over 1.0 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0002",
+    "asset_id": "2107",
+    "start_time": "2018-04-07 14:45:00",
+    "end_time": "2018-04-07 16:00:00",
+    "severity": "high",
+    "energy_deviation_kwh": -688.08,
+    "rel_deviation_pct": -99.17,
+    "evidence_confidence": "medium",
+    "summary": "During 2018-04-07 14:45:00 to 2018-04-07 16:00:00 (1.5 h), System 2107 generated 5.8 kWh against a pvlib estimate of 693.8 kWh (deviation: -688.1 kWh, -99.2%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "5/6 intervals showed <=1 kW AC while avg POA was 622.0 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0003",
+    "asset_id": "2107",
+    "start_time": "2018-04-08 09:15:00",
+    "end_time": "2018-04-08 17:30:00",
+    "severity": "high",
+    "energy_deviation_kwh": -4666.71,
+    "rel_deviation_pct": -99.36,
+    "evidence_confidence": "medium",
+    "summary": "During 2018-04-08 09:15:00 to 2018-04-08 17:30:00 (8.5 h), System 2107 generated 30.1 kWh against a pvlib estimate of 4,696.8 kWh (deviation: -4,666.7 kWh, -99.4%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "33/34 intervals showed <=1 kW AC while avg POA was 822.8 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0004",
+    "asset_id": "2107",
+    "start_time": "2018-04-09 10:15:00",
+    "end_time": "2018-04-09 15:15:00",
+    "severity": "high",
+    "energy_deviation_kwh": -2716.56,
+    "rel_deviation_pct": -90.02,
+    "evidence_confidence": "medium",
+    "summary": "During 2018-04-09 10:15:00 to 2018-04-09 15:15:00 (5.25 h), System 2107 generated 301.1 kWh against a pvlib estimate of 3,017.7 kWh (deviation: -2,716.6 kWh, -90.0%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 301.12 kWh vs expected 3017.68 kWh (-90.02%) over 5.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0005",
+    "asset_id": "2107",
+    "start_time": "2018-12-19 10:45:00",
+    "end_time": "2018-12-19 12:30:00",
+    "severity": "high",
+    "energy_deviation_kwh": -1011.97,
+    "rel_deviation_pct": -94.97,
+    "evidence_confidence": "medium",
+    "summary": "During 2018-12-19 10:45:00 to 2018-12-19 12:30:00 (2.0 h), System 2107 generated 53.6 kWh against a pvlib estimate of 1,065.6 kWh (deviation: -1,012.0 kWh, -95.0%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "5/8 intervals showed <=1 kW AC while avg POA was 718.8 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0006",
+    "asset_id": "2107",
+    "start_time": "2019-02-22 08:30:00",
+    "end_time": "2019-02-22 16:30:00",
+    "severity": "high",
+    "energy_deviation_kwh": -4492.19,
+    "rel_deviation_pct": -100.0,
+    "evidence_confidence": "high",
+    "summary": "During 2019-02-22 08:30:00 to 2019-02-22 16:30:00 (8.25 h), System 2107 generated 0.0 kWh against a pvlib estimate of 4,492.2 kWh (deviation: -4,492.2 kWh, -100.0%). Primary evidence status: valid_zero_output_outage_candidate. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "33/33 intervals showed <=1 kW AC while avg POA was 775.2 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0007",
+    "asset_id": "2107",
+    "start_time": "2020-01-09 12:45:00",
+    "end_time": "2020-01-09 13:30:00",
+    "severity": "high",
+    "energy_deviation_kwh": -356.25,
+    "rel_deviation_pct": -100.0,
+    "evidence_confidence": "high",
+    "summary": "During 2020-01-09 12:45:00 to 2020-01-09 13:30:00 (1.0 h), System 2107 generated 0.0 kWh against a pvlib estimate of 356.2 kWh (deviation: -356.2 kWh, -100.0%). Primary evidence status: valid_zero_output_outage_candidate. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "4/4 intervals showed <=1 kW AC while avg POA was 465.1 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0008",
+    "asset_id": "2107",
+    "start_time": "2020-01-09 14:00:00",
+    "end_time": "2020-01-09 16:00:00",
+    "severity": "high",
+    "energy_deviation_kwh": -951.01,
+    "rel_deviation_pct": -100.0,
+    "evidence_confidence": "high",
+    "summary": "During 2020-01-09 14:00:00 to 2020-01-09 16:00:00 (2.25 h), System 2107 generated 0.0 kWh against a pvlib estimate of 951.0 kWh (deviation: -951.0 kWh, -100.0%). Primary evidence status: valid_zero_output_outage_candidate. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "9/9 intervals showed <=1 kW AC while avg POA was 561.1 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0009",
+    "asset_id": "2107",
+    "start_time": "2020-01-18 10:00:00",
+    "end_time": "2020-01-18 14:15:00",
+    "severity": "high",
+    "energy_deviation_kwh": -2506.45,
+    "rel_deviation_pct": -100.0,
+    "evidence_confidence": "high",
+    "summary": "During 2020-01-18 10:00:00 to 2020-01-18 14:15:00 (4.5 h), System 2107 generated 0.0 kWh against a pvlib estimate of 2,506.4 kWh (deviation: -2,506.4 kWh, -100.0%). Primary evidence status: valid_zero_output_outage_candidate. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "18/18 intervals showed <=1 kW AC while avg POA was 737.1 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0010",
+    "asset_id": "2107",
+    "start_time": "2020-12-08 14:15:00",
+    "end_time": "2020-12-08 15:45:00",
+    "severity": "medium",
+    "energy_deviation_kwh": -465.49,
+    "rel_deviation_pct": -69.63,
+    "evidence_confidence": "medium",
+    "summary": "During 2020-12-08 14:15:00 to 2020-12-08 15:45:00 (1.75 h), System 2107 generated 203.0 kWh against a pvlib estimate of 668.5 kWh (deviation: -465.5 kWh, -69.6%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 203.04 kWh vs expected 668.53 kWh (-69.63%) over 1.75 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0011",
+    "asset_id": "2107",
+    "start_time": "2021-10-20 07:15:00",
+    "end_time": "2021-10-21 09:45:00",
+    "severity": "high",
+    "energy_deviation_kwh": -13173.56,
+    "rel_deviation_pct": -94.12,
+    "evidence_confidence": "medium",
+    "summary": "During 2021-10-20 07:15:00 to 2021-10-21 09:45:00 (26.0 h), System 2107 generated 822.7 kWh against a pvlib estimate of 13,996.3 kWh (deviation: -13,173.6 kWh, -94.1%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "52/104 intervals showed <=1 kW AC while avg POA was 736.0 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0012",
+    "asset_id": "2107",
+    "start_time": "2021-10-21 16:30:00",
+    "end_time": "2021-10-22 05:15:00",
+    "severity": "high",
+    "energy_deviation_kwh": -6707.04,
+    "rel_deviation_pct": -98.52,
+    "evidence_confidence": "medium",
+    "summary": "During 2021-10-21 16:30:00 to 2021-10-22 05:15:00 (12.0 h), System 2107 generated 100.8 kWh against a pvlib estimate of 6,807.8 kWh (deviation: -6,707.0 kWh, -98.5%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "41/48 intervals showed <=1 kW AC while avg POA was 768.1 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0013",
+    "asset_id": "2107",
+    "start_time": "2023-03-18 10:00:00",
+    "end_time": "2023-03-18 14:00:00",
+    "severity": "high",
+    "energy_deviation_kwh": -1515.15,
+    "rel_deviation_pct": -100.0,
+    "evidence_confidence": "high",
+    "summary": "During 2023-03-18 10:00:00 to 2023-03-18 14:00:00 (4.25 h), System 2107 generated 0.0 kWh against a pvlib estimate of 1,515.2 kWh (deviation: -1,515.2 kWh, -100.0%). Primary evidence status: valid_zero_output_outage_candidate. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "possible_outage_or_curtailment",
+        "evidence": "17/17 intervals showed <=1 kW AC while avg POA was 479.5 W/m2.",
+        "strength": "strong"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0014",
+    "asset_id": "2107",
+    "start_time": "2024-01-15 11:00:00",
+    "end_time": "2024-01-15 13:45:00",
+    "severity": "high",
+    "energy_deviation_kwh": -1204.46,
+    "rel_deviation_pct": -69.87,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-01-15 11:00:00 to 2024-01-15 13:45:00 (3.0 h), System 2107 generated 519.5 kWh against a pvlib estimate of 1,724.0 kWh (deviation: -1,204.5 kWh, -69.9%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 519.52 kWh vs expected 1723.98 kWh (-69.87%) over 3.0 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "p2_line_daily",
+  "position": {
+    "x": 20,
+    "y": 140,
+    "z": 3000,
+    "width": 1240,
+    "height": 300,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactGenerationDaily"
+                    }
+                  },
+                  "Property": "generation_date"
+                }
+              },
+              "queryRef": "FactGenerationDaily.generation_date",
+              "nativeQueryRef": "generation_date",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FactGenerationDaily"
+                        }
+                      },
+                      "Property": "actual_energy_kwh"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(FactGenerationDaily.actual_energy_kwh)",
+              "nativeQueryRef": "actual_energy_kwh"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FactGenerationDaily"
+                        }
+                      },
+                      "Property": "rolling_7d_actual_energy_kwh"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(FactGenerationDaily.rolling_7d_actual_energy_kwh)",
+              "nativeQueryRef": "rolling_7d_actual_energy_kwh"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Daily Generation vs 7-Day Rolling Average (kWh)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

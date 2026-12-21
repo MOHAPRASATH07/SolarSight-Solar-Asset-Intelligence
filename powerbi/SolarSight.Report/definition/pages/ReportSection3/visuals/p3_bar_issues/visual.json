@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "p3_bar_issues",
+  "position": {
+    "x": 20,
+    "y": 320,
+    "z": 2000,
+    "width": 600,
+    "height": 370,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QualityIssues2107"
+                    }
+                  },
+                  "Property": "description"
+                }
+              },
+              "queryRef": "QualityIssues2107.description",
+              "nativeQueryRef": "description",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "QualityIssues2107"
+                        }
+                      },
+                      "Property": "flagged_intervals"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(QualityIssues2107.flagged_intervals)",
+              "nativeQueryRef": "flagged_intervals"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Flagged Intervals by Quality Rule (PVDAQ 2107)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

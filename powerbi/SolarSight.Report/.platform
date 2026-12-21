@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SolarSight"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4c5f7ba6-a610-42af-ac34-1af1bf2817a6"
+  }
+}

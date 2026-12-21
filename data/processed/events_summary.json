@@ -1,0 +1,13 @@
+{
+  "operating_days_evaluated": 2324,
+  "valid_daylight_intervals": 83815,
+  "fixed_threshold_kw": -120.0,
+  "fixed_flagged_intervals": 10085,
+  "fixed_alerts_per_day": 4.34,
+  "mad_flagged_intervals": 834,
+  "mad_alerts_per_day": 0.36,
+  "persistent_events_count": 14,
+  "events_per_operating_day": 0.006,
+  "total_estimated_shortfall_kwh": -40781.42,
+  "note": "PVDAQ lacks ground-truth fault labels; precision/recall are NOT fabricated. False-alert frequency is controlled via rolling MAD + 1-hour persistence grouping."
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "p1_chart_act_vs_exp",
+  "position": {
+    "x": 20,
+    "y": 140,
+    "z": 5000,
+    "width": 960,
+    "height": 460,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "lineClusteredColumnComboChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMonthlySummary"
+                    }
+                  },
+                  "Property": "month_start"
+                }
+              },
+              "queryRef": "FactMonthlySummary.month_start",
+              "nativeQueryRef": "month_start",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FactMonthlySummary"
+                        }
+                      },
+                      "Property": "matched_actual_energy_kwh"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(FactMonthlySummary.matched_actual_energy_kwh)",
+              "nativeQueryRef": "matched_actual_energy_kwh"
+            }
+          ]
+        },
+        "Y2": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FactMonthlySummary"
+                        }
+                      },
+                      "Property": "expected_energy_kwh"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(FactMonthlySummary.expected_energy_kwh)",
+              "nativeQueryRef": "expected_energy_kwh"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly Actual vs Expected Energy (kWh)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

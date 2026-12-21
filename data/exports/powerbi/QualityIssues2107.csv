@@ -1,0 +1,13 @@
+asset_id,rule_code,severity,description,flagged_intervals,total_intervals,pct_of_intervals
+2107,missing_power,high,Missing AC meter power observation,5322,315551,1.687
+2107,missing_poa,high,Missing POA irradiance observation,90453,315551,28.665
+2107,missing_temp,medium,Missing ambient temperature observation,77563,315551,24.58
+2107,missing_wind,low,Missing wind speed observation,80204,315551,25.417
+2107,power_out_of_range,high,AC power < 0 or > 110% DC capacity,1,315551,0.0
+2107,poa_out_of_range,high,"POA < 0 or > 1,450 W/m2",0,315551,0.0
+2107,poa_clamped_1400,medium,"POA hitting >= 1,399 W/m2 upper clip",0,315551,0.0
+2107,temp_out_of_range,medium,"Ambient temp outside [-40, 55] C",0,315551,0.0
+2107,stuck_power,medium,AC power stuck > 1 kW for >= 3 hours,0,315551,0.0
+2107,stuck_poa,medium,POA stuck > 1 W/m2 for >= 3 hours,0,315551,0.0
+2107,night_generation,medium,AC power > 5 kW when POA <= 5 W/m2,764,315551,0.242
+2107,daylight_zero_gen,high,AC power <= 1 kW when POA > 200 W/m2,414,315551,0.131

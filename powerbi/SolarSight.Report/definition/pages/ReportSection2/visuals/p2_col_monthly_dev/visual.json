@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "p2_col_monthly_dev",
+  "position": {
+    "x": 20,
+    "y": 460,
+    "z": 4000,
+    "width": 1240,
+    "height": 240,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMonthlySummary"
+                    }
+                  },
+                  "Property": "month_start"
+                }
+              },
+              "queryRef": "FactMonthlySummary.month_start",
+              "nativeQueryRef": "month_start",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FactMonthlySummary"
+                        }
+                      },
+                      "Property": "energy_deviation_kwh"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(FactMonthlySummary.energy_deviation_kwh)",
+              "nativeQueryRef": "energy_deviation_kwh"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly Energy Deviation (kWh)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

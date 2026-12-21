@@ -1,0 +1,3 @@
+asset_id,public_name,site_id,location,climate_type,latitude,longitude,elevation_m,dc_capacity_kw,mount_type,tracking,tilt_deg,azimuth_deg,raw_timezone_code,canonical_timezone,native_resolution,num_metadata_channels,role
+2107,Farm Solar Array,7211,"Arbuckle, CA",Csa,38.996306,-122.134111,10.0,893.0,ground,False,25.0,180.0,PST8PDT,America/Los_Angeles,5-15 min,125,primary_mvp
+9068,SR_CO,7213,"Kersey, CO",Bsk,40.3864,-104.5512,1407.0,4738.0,single-axis tracker,True,0.0,180.0,7,Etc/GMT+7,5 min,438,secondary_drift_benchmark

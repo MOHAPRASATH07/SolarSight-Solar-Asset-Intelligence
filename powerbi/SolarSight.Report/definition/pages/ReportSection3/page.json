@@ -1,0 +1,6 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "ReportSection3",
+  "displayName": "Data Quality",
+  "displayOption": "DeprecatedDynamic"
+}
