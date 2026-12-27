@@ -1,135 +1,135 @@
 {
-  "train_dates": "2017-12-01 to 2022-09-17",
-  "test_dates": "2022-09-18 to 2024-11-01",
-  "train_obs": 74524,
-  "test_obs": 32008,
-  "linear_poa_coef": 0.65298,
+  "train_dates": "2017-12-01 to 2023-07-15",
+  "test_dates": "2023-07-16 to 2025-12-31",
+  "train_obs": 87444,
+  "test_obs": 37268,
+  "linear_poa_coef": 0.65674,
   "best_test_model_by_mae": "hgbr_ml",
   "metrics": [
     {
       "model_name": "linear_poa",
       "split": "train",
-      "n_obs": 74524,
-      "mae_kw": 65.77,
-      "rmse_kw": 89.3,
-      "nmae_pct_cap": 7.37,
-      "bias_kw": 5.35,
-      "r2": 0.8395
+      "n_obs": 87444,
+      "mae_kw": 66.91,
+      "rmse_kw": 90.59,
+      "nmae_pct_cap": 7.49,
+      "bias_kw": 5.74,
+      "r2": 0.8367
     },
     {
       "model_name": "linear_poa",
       "split": "test",
-      "n_obs": 32008,
-      "mae_kw": 65.68,
-      "rmse_kw": 87.49,
-      "nmae_pct_cap": 7.36,
-      "bias_kw": 18.59,
-      "r2": 0.8477
+      "n_obs": 37268,
+      "mae_kw": 57.35,
+      "rmse_kw": 75.48,
+      "nmae_pct_cap": 6.42,
+      "bias_kw": 9.44,
+      "r2": 0.8841
     },
     {
       "model_name": "pvlib_pvwatts",
       "split": "train",
-      "n_obs": 74524,
-      "mae_kw": 64.02,
-      "rmse_kw": 88.41,
-      "nmae_pct_cap": 7.17,
-      "bias_kw": -17.54,
-      "r2": 0.8427
+      "n_obs": 87444,
+      "mae_kw": 64.7,
+      "rmse_kw": 88.9,
+      "nmae_pct_cap": 7.24,
+      "bias_kw": -15.74,
+      "r2": 0.8428
     },
     {
       "model_name": "pvlib_pvwatts",
       "split": "test",
-      "n_obs": 32008,
-      "mae_kw": 62.36,
-      "rmse_kw": 82.19,
-      "nmae_pct_cap": 6.98,
-      "bias_kw": -3.48,
-      "r2": 0.8656
+      "n_obs": 37268,
+      "mae_kw": 56.06,
+      "rmse_kw": 74.07,
+      "nmae_pct_cap": 6.28,
+      "bias_kw": -11.76,
+      "r2": 0.8884
     },
     {
       "model_name": "hgbr_ml",
       "split": "train",
-      "n_obs": 74524,
-      "mae_kw": 42.7,
-      "rmse_kw": 61.31,
-      "nmae_pct_cap": 4.78,
-      "bias_kw": 0.01,
-      "r2": 0.9244
+      "n_obs": 87444,
+      "mae_kw": 43.92,
+      "rmse_kw": 63.3,
+      "nmae_pct_cap": 4.92,
+      "bias_kw": 0.1,
+      "r2": 0.9203
     },
     {
       "model_name": "hgbr_ml",
       "split": "test",
-      "n_obs": 32008,
-      "mae_kw": 46.96,
-      "rmse_kw": 65.83,
-      "nmae_pct_cap": 5.26,
-      "bias_kw": 13.64,
-      "r2": 0.9138
+      "n_obs": 37268,
+      "mae_kw": 43.39,
+      "rmse_kw": 59.12,
+      "nmae_pct_cap": 4.86,
+      "bias_kw": 5.84,
+      "r2": 0.9289
     }
   ],
   "error_by_poa_bin": [
     {
       "model_name": "hgbr_ml",
       "poa_bin": "High (>700 W/m2)",
-      "n_obs": 11395,
-      "mae_kw": 55.18,
-      "bias_kw": 14.45
+      "n_obs": 13025,
+      "mae_kw": 53.67,
+      "bias_kw": 10.68
     },
     {
       "model_name": "hgbr_ml",
       "poa_bin": "Low (<300 W/m2)",
-      "n_obs": 11330,
-      "mae_kw": 32.28,
-      "bias_kw": 12.36
+      "n_obs": 13564,
+      "mae_kw": 29.14,
+      "bias_kw": 1.44
     },
     {
       "model_name": "hgbr_ml",
       "poa_bin": "Mid (300-700 W/m2)",
-      "n_obs": 9283,
-      "mae_kw": 54.8,
-      "bias_kw": 14.2
+      "n_obs": 10679,
+      "mae_kw": 48.94,
+      "bias_kw": 5.52
     },
     {
       "model_name": "linear_poa",
       "poa_bin": "High (>700 W/m2)",
-      "n_obs": 11395,
-      "mae_kw": 61.62,
-      "bias_kw": 3.98
+      "n_obs": 13025,
+      "mae_kw": 59.03,
+      "bias_kw": -3.54
     },
     {
       "model_name": "linear_poa",
       "poa_bin": "Low (<300 W/m2)",
-      "n_obs": 11330,
-      "mae_kw": 52.18,
-      "bias_kw": 21.61
+      "n_obs": 13564,
+      "mae_kw": 42.48,
+      "bias_kw": 12.17
     },
     {
       "model_name": "linear_poa",
       "poa_bin": "Mid (300-700 W/m2)",
-      "n_obs": 9283,
-      "mae_kw": 87.14,
-      "bias_kw": 32.84
+      "n_obs": 10679,
+      "mae_kw": 74.18,
+      "bias_kw": 21.82
     },
     {
       "model_name": "pvlib_pvwatts",
       "poa_bin": "High (>700 W/m2)",
-      "n_obs": 11395,
-      "mae_kw": 57.64,
-      "bias_kw": -15.64
+      "n_obs": 13025,
+      "mae_kw": 57.12,
+      "bias_kw": -22.9
     },
     {
       "model_name": "pvlib_pvwatts",
       "poa_bin": "Low (<300 W/m2)",
-      "n_obs": 11330,
-      "mae_kw": 50.62,
-      "bias_kw": 9.59
+      "n_obs": 13564,
+      "mae_kw": 41.61,
+      "bias_kw": 0.88
     },
     {
       "model_name": "pvlib_pvwatts",
       "poa_bin": "Mid (300-700 W/m2)",
-      "n_obs": 9283,
-      "mae_kw": 82.46,
-      "bias_kw": -4.52
+      "n_obs": 10679,
+      "mae_kw": 73.12,
+      "bias_kw": -14.24
     }
   ]
 }

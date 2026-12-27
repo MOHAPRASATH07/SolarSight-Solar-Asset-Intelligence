@@ -8,7 +8,7 @@ WITH daily_gen AS (
         CAST(date AS DATE) AS generation_date,
         COUNT(*) AS total_intervals,
         SUM(CASE WHEN is_valid_for_modeling THEN 1 ELSE 0 END) AS valid_intervals,
-        SUM(CASE WHEN ac_power_kw IS NOT NULL THEN actual_energy_kwh ELSE 0 END) AS actual_energy_kwh,
+        SUM(CASE WHEN ac_power_kw IS NOT NULL AND NOT flag_power_out_of_range THEN actual_energy_kwh ELSE 0 END) AS actual_energy_kwh,
         SUM(CASE WHEN expected_energy_kwh IS NOT NULL THEN expected_energy_kwh ELSE 0 END) AS expected_energy_kwh,
         SUM(CASE WHEN expected_energy_kwh IS NOT NULL THEN actual_energy_kwh ELSE 0 END) AS matched_actual_energy_kwh,
         AVG(poa_irradiance_wm2) AS avg_poa_wm2,

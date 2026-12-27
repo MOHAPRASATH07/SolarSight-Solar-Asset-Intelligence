@@ -125,15 +125,26 @@ def build_dim_sensor(system_ids: list[str] | None = None) -> pd.DataFrame:
     return pd.DataFrame(rows).drop_duplicates(subset=["sensor_id"]).reset_index(drop=True)
 
 
-def _concat_csvs(paths: list[Path]) -> pd.DataFrame:
+def _concat_csvs(paths: list[Path], local_tz: str = "America/Los_Angeles") -> pd.DataFrame:
+    """Concatenate CSVs while normalizing mixed local/UTC timestamp column names.
+
+    In PVDAQ 2107, historical/2024 files use `measured_on` (local time), whereas
+    2025 irradiance and environment files switched to `utc_measured_on` (UTC).
+    """
     dfs = []
     for p in paths:
         df = pd.read_csv(p, low_memory=False)
+        if "measured_on" in df.columns:
+            ts = pd.to_datetime(df["measured_on"], errors="coerce")
+        elif "utc_measured_on" in df.columns:
+            ts_utc = pd.to_datetime(df["utc_measured_on"], errors="coerce", utc=True)
+            ts = ts_utc.dt.tz_convert(local_tz).dt.tz_localize(None)
+        else:
+            raise KeyError(f"No recognized timestamp column in {p.name}: {list(df.columns)}")
+        df["measured_on"] = ts
         df["source_file"] = p.name
         dfs.append(df)
-    out = pd.concat(dfs, ignore_index=True)
-    out["measured_on"] = pd.to_datetime(out["measured_on"], errors="coerce")
-    return out
+    return pd.concat(dfs, ignore_index=True)
 
 
 def build_canonical_2107() -> tuple[pd.DataFrame, dict[str, Any]]:

@@ -250,5 +250,347 @@
         "strength": "indeterminate"
       }
     ]
+  },
+  {
+    "event_id": "EVT-2107-0015",
+    "asset_id": "2107",
+    "start_time": "2024-11-27 14:30:00",
+    "end_time": "2024-11-27 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -198.2,
+    "rel_deviation_pct": -42.53,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-11-27 14:30:00 to 2024-11-27 15:30:00 (1.25 h), System 2107 generated 267.8 kWh against a pvlib estimate of 466.0 kWh (deviation: -198.2 kWh, -42.5%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 267.84 kWh vs expected 466.04 kWh (-42.53%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0016",
+    "asset_id": "2107",
+    "start_time": "2024-11-28 14:30:00",
+    "end_time": "2024-11-28 15:45:00",
+    "severity": "low",
+    "energy_deviation_kwh": -232.12,
+    "rel_deviation_pct": -44.78,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-11-28 14:30:00 to 2024-11-28 15:45:00 (1.5 h), System 2107 generated 286.2 kWh against a pvlib estimate of 518.4 kWh (deviation: -232.1 kWh, -44.8%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 286.24 kWh vs expected 518.36 kWh (-44.78%) over 1.5 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0017",
+    "asset_id": "2107",
+    "start_time": "2024-11-29 14:30:00",
+    "end_time": "2024-11-29 15:45:00",
+    "severity": "low",
+    "energy_deviation_kwh": -240.31,
+    "rel_deviation_pct": -45.72,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-11-29 14:30:00 to 2024-11-29 15:45:00 (1.5 h), System 2107 generated 285.3 kWh against a pvlib estimate of 525.6 kWh (deviation: -240.3 kWh, -45.7%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 285.28 kWh vs expected 525.59 kWh (-45.72%) over 1.5 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0018",
+    "asset_id": "2107",
+    "start_time": "2024-11-30 14:30:00",
+    "end_time": "2024-11-30 15:15:00",
+    "severity": "low",
+    "energy_deviation_kwh": -163.94,
+    "rel_deviation_pct": -44.65,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-11-30 14:30:00 to 2024-11-30 15:15:00 (1.0 h), System 2107 generated 203.2 kWh against a pvlib estimate of 367.1 kWh (deviation: -163.9 kWh, -44.6%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 203.2 kWh vs expected 367.14 kWh (-44.65%) over 1.0 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0019",
+    "asset_id": "2107",
+    "start_time": "2024-12-02 14:30:00",
+    "end_time": "2024-12-02 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -213.35,
+    "rel_deviation_pct": -47.8,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-02 14:30:00 to 2024-12-02 15:30:00 (1.25 h), System 2107 generated 233.0 kWh against a pvlib estimate of 446.3 kWh (deviation: -213.3 kWh, -47.8%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 232.96 kWh vs expected 446.31 kWh (-47.8%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0020",
+    "asset_id": "2107",
+    "start_time": "2024-12-03 14:30:00",
+    "end_time": "2024-12-03 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -210.91,
+    "rel_deviation_pct": -47.97,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-03 14:30:00 to 2024-12-03 15:30:00 (1.25 h), System 2107 generated 228.8 kWh against a pvlib estimate of 439.7 kWh (deviation: -210.9 kWh, -48.0%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 228.8 kWh vs expected 439.71 kWh (-47.97%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0021",
+    "asset_id": "2107",
+    "start_time": "2024-12-04 14:30:00",
+    "end_time": "2024-12-04 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -218.04,
+    "rel_deviation_pct": -48.43,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-04 14:30:00 to 2024-12-04 15:30:00 (1.25 h), System 2107 generated 232.2 kWh against a pvlib estimate of 450.2 kWh (deviation: -218.0 kWh, -48.4%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 232.16 kWh vs expected 450.2 kWh (-48.43%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0022",
+    "asset_id": "2107",
+    "start_time": "2024-12-05 14:30:00",
+    "end_time": "2024-12-05 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -202.4,
+    "rel_deviation_pct": -46.35,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-05 14:30:00 to 2024-12-05 15:30:00 (1.25 h), System 2107 generated 234.2 kWh against a pvlib estimate of 436.6 kWh (deviation: -202.4 kWh, -46.4%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 234.24 kWh vs expected 436.64 kWh (-46.35%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0023",
+    "asset_id": "2107",
+    "start_time": "2024-12-06 14:30:00",
+    "end_time": "2024-12-06 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -202.44,
+    "rel_deviation_pct": -45.59,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-06 14:30:00 to 2024-12-06 15:30:00 (1.25 h), System 2107 generated 241.6 kWh against a pvlib estimate of 444.0 kWh (deviation: -202.4 kWh, -45.6%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 241.6 kWh vs expected 444.04 kWh (-45.59%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0024",
+    "asset_id": "2107",
+    "start_time": "2024-12-08 14:30:00",
+    "end_time": "2024-12-08 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -219.85,
+    "rel_deviation_pct": -46.69,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-08 14:30:00 to 2024-12-08 15:30:00 (1.25 h), System 2107 generated 251.0 kWh against a pvlib estimate of 470.9 kWh (deviation: -219.8 kWh, -46.7%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 251.04 kWh vs expected 470.89 kWh (-46.69%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0025",
+    "asset_id": "2107",
+    "start_time": "2024-12-09 14:30:00",
+    "end_time": "2024-12-09 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -225.28,
+    "rel_deviation_pct": -46.61,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-09 14:30:00 to 2024-12-09 15:30:00 (1.25 h), System 2107 generated 258.1 kWh against a pvlib estimate of 483.4 kWh (deviation: -225.3 kWh, -46.6%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 258.08 kWh vs expected 483.36 kWh (-46.61%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0026",
+    "asset_id": "2107",
+    "start_time": "2024-12-24 14:30:00",
+    "end_time": "2024-12-24 15:15:00",
+    "severity": "low",
+    "energy_deviation_kwh": -174.75,
+    "rel_deviation_pct": -43.42,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-24 14:30:00 to 2024-12-24 15:15:00 (1.0 h), System 2107 generated 227.7 kWh against a pvlib estimate of 402.4 kWh (deviation: -174.8 kWh, -43.4%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 227.68 kWh vs expected 402.43 kWh (-43.42%) over 1.0 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0027",
+    "asset_id": "2107",
+    "start_time": "2024-12-30 14:30:00",
+    "end_time": "2024-12-30 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -225.09,
+    "rel_deviation_pct": -43.6,
+    "evidence_confidence": "medium",
+    "summary": "During 2024-12-30 14:30:00 to 2024-12-30 15:30:00 (1.25 h), System 2107 generated 291.2 kWh against a pvlib estimate of 516.3 kWh (deviation: -225.1 kWh, -43.6%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 291.2 kWh vs expected 516.29 kWh (-43.6%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0028",
+    "asset_id": "2107",
+    "start_time": "2025-01-08 14:45:00",
+    "end_time": "2025-01-08 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -175.39,
+    "rel_deviation_pct": -43.97,
+    "evidence_confidence": "medium",
+    "summary": "During 2025-01-08 14:45:00 to 2025-01-08 15:30:00 (1.0 h), System 2107 generated 223.5 kWh against a pvlib estimate of 398.9 kWh (deviation: -175.4 kWh, -44.0%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 223.52 kWh vs expected 398.91 kWh (-43.97%) over 1.0 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0029",
+    "asset_id": "2107",
+    "start_time": "2025-11-22 14:45:00",
+    "end_time": "2025-11-22 15:45:00",
+    "severity": "medium",
+    "energy_deviation_kwh": -336.77,
+    "rel_deviation_pct": -83.7,
+    "evidence_confidence": "medium",
+    "summary": "During 2025-11-22 14:45:00 to 2025-11-22 15:45:00 (1.25 h), System 2107 generated 65.6 kWh against a pvlib estimate of 402.4 kWh (deviation: -336.8 kWh, -83.7%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 65.6 kWh vs expected 402.37 kWh (-83.7%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0030",
+    "asset_id": "2107",
+    "start_time": "2025-12-14 14:15:00",
+    "end_time": "2025-12-14 15:15:00",
+    "severity": "low",
+    "energy_deviation_kwh": -239.33,
+    "rel_deviation_pct": -48.32,
+    "evidence_confidence": "medium",
+    "summary": "During 2025-12-14 14:15:00 to 2025-12-14 15:15:00 (1.25 h), System 2107 generated 256.0 kWh against a pvlib estimate of 495.3 kWh (deviation: -239.3 kWh, -48.3%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 256.0 kWh vs expected 495.33 kWh (-48.32%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0031",
+    "asset_id": "2107",
+    "start_time": "2025-12-27 14:30:00",
+    "end_time": "2025-12-27 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -248.73,
+    "rel_deviation_pct": -51.43,
+    "evidence_confidence": "medium",
+    "summary": "During 2025-12-27 14:30:00 to 2025-12-27 15:30:00 (1.25 h), System 2107 generated 234.9 kWh against a pvlib estimate of 483.6 kWh (deviation: -248.7 kWh, -51.4%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 234.88 kWh vs expected 483.61 kWh (-51.43%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0032",
+    "asset_id": "2107",
+    "start_time": "2025-12-28 14:30:00",
+    "end_time": "2025-12-28 15:30:00",
+    "severity": "low",
+    "energy_deviation_kwh": -254.94,
+    "rel_deviation_pct": -52.01,
+    "evidence_confidence": "medium",
+    "summary": "During 2025-12-28 14:30:00 to 2025-12-28 15:30:00 (1.25 h), System 2107 generated 235.2 kWh against a pvlib estimate of 490.1 kWh (deviation: -254.9 kWh, -52.0%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 235.2 kWh vs expected 490.14 kWh (-52.01%) over 1.25 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2107-0033",
+    "asset_id": "2107",
+    "start_time": "2025-12-29 14:30:00",
+    "end_time": "2025-12-29 15:45:00",
+    "severity": "medium",
+    "energy_deviation_kwh": -300.74,
+    "rel_deviation_pct": -53.33,
+    "evidence_confidence": "medium",
+    "summary": "During 2025-12-29 14:30:00 to 2025-12-29 15:45:00 (1.5 h), System 2107 generated 263.2 kWh against a pvlib estimate of 563.9 kWh (deviation: -300.7 kWh, -53.3%). Primary evidence status: valid_measurements. Available telemetry is insufficient to claim a confirmed faulty component without maintenance logs.",
+    "hypotheses": [
+      {
+        "category": "unexplained_persistent_underperformance",
+        "evidence": "Actual 263.2 kWh vs expected 563.94 kWh (-53.33%) over 1.5 h with valid sensors. Possible causes include soiling, partial shading, inverter trip, or grid curtailment \u2014 requires field verification.",
+        "strength": "indeterminate"
+      }
+    ]
   }
 ]

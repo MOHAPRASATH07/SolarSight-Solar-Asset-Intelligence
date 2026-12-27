@@ -1,7 +1,7 @@
 {
   "2107_total_intervals": 315551,
-  "2107_valid_intervals": 222806,
-  "2107_valid_pct": 70.61,
+  "2107_valid_intervals": 262486,
+  "2107_valid_pct": 83.18,
   "2107_issues": [
     {
       "asset_id": "2107",
@@ -17,27 +17,27 @@
       "rule_code": "missing_poa",
       "severity": "high",
       "description": "Missing POA irradiance observation",
-      "flagged_intervals": 90453,
+      "flagged_intervals": 50773,
       "total_intervals": 315551,
-      "pct_of_intervals": 28.665
+      "pct_of_intervals": 16.09
     },
     {
       "asset_id": "2107",
       "rule_code": "missing_temp",
       "severity": "medium",
       "description": "Missing ambient temperature observation",
-      "flagged_intervals": 77563,
+      "flagged_intervals": 39576,
       "total_intervals": 315551,
-      "pct_of_intervals": 24.58
+      "pct_of_intervals": 12.542
     },
     {
       "asset_id": "2107",
       "rule_code": "missing_wind",
       "severity": "low",
       "description": "Missing wind speed observation",
-      "flagged_intervals": 80204,
+      "flagged_intervals": 40822,
       "total_intervals": 315551,
-      "pct_of_intervals": 25.417
+      "pct_of_intervals": 12.937
     },
     {
       "asset_id": "2107",
@@ -98,18 +98,27 @@
       "rule_code": "night_generation",
       "severity": "medium",
       "description": "AC power > 5 kW when POA <= 5 W/m2",
-      "flagged_intervals": 764,
+      "flagged_intervals": 767,
       "total_intervals": 315551,
-      "pct_of_intervals": 0.242
+      "pct_of_intervals": 0.243
     },
     {
       "asset_id": "2107",
       "rule_code": "daylight_zero_gen",
       "severity": "high",
       "description": "AC power <= 1 kW when POA > 200 W/m2",
-      "flagged_intervals": 414,
+      "flagged_intervals": 423,
       "total_intervals": 315551,
-      "pct_of_intervals": 0.131
+      "pct_of_intervals": 0.134
+    },
+    {
+      "asset_id": "2107",
+      "rule_code": "inverter_clipping",
+      "severity": "low",
+      "description": "AC power >= 700 kW inverter clipping ceiling",
+      "flagged_intervals": 1233,
+      "total_intervals": 315551,
+      "pct_of_intervals": 0.391
     }
   ],
   "9068_cross_sensor": {

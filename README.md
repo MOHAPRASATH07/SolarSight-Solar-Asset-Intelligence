@@ -58,25 +58,25 @@ Models    SQLite Notes    (20 DAX, 5pg)     (6 Screens)
 | Metric | Value | Notes |
 | :--- | ---: | :--- |
 | Operating Days | `3,287` | `2017-12-01` – `2025` (15-min spine) |
-| Total Actual Energy | `11,850,321.0 kWh` | Integrated as `kW × 0.25 h` on valid intervals |
-| Matched Actual Energy | `9,001,422.2 kWh` | Restricted to intervals with valid expected baseline |
-| Expected Energy (`pvlib` PVWatts) | `9,356,041.4 kWh` | Faiman cell temp + PVWatts DC/AC |
-| Deviation (`Matched Actual - Expected`) | `-354,619.2 kWh` (`-3.8%`) | Apples-to-apples comparison |
-| Valid Data Coverage | `70.61%` | `222,806 / 315,551` intervals |
+| Total Actual Energy | `11,849,875.1 kWh` | Integrated as `kW × 0.25 h` (out-of-range spikes excluded) |
+| Matched Actual Energy | `10,429,760.9 kWh` | Restricted to intervals with valid expected baseline |
+| Expected Energy (`pvlib` PVWatts) | `10,883,436.7 kWh` | Faiman cell temp + PVWatts DC/AC |
+| Deviation (`Matched Actual - Expected`) | `-453,675.9 kWh` (`-4.2%`) | Apples-to-apples comparison |
+| Valid Data Coverage | `83.18%` | `262,486 / 315,551` intervals (2025: `97.6%`) |
 
 ---
 
 ### 2. Expected-Generation Model Comparison (Strict Chronological Holdout)
 
-All three models were evaluated on the **exact same `32,008` holdout intervals** (`2022-09-18` to `2024-11-01`). Training used only `2017-12-01` to `2022-09-17` (`74,524` obs) with **zero future/rolling features** and **zero target leakage**.
+All three models were evaluated on the **exact same `37,268` holdout intervals**. Training used strictly earlier dates with **zero future/rolling features** and **zero target leakage**.
 
 ![Chronological Holdout MAE by Season](docs/images/model_evaluation_seasonal.png)
 
 | Model | Family | Test MAE (kW) | Test RMSE (kW) | NMAE (% cap) | Test Bias (kW) | Test R² |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| `linear_poa` | Simple Reference | 65.68 | 87.49 | 7.36% | +18.59 | 0.8477 |
-| `pvlib_pvwatts` | Physics-Informed | 62.36 | 82.19 | 6.98% | **-3.48** | 0.8656 |
-| `hgbr_ml` | Machine Learning | **46.96** | **65.83** | **5.26%** | +13.64 | **0.9138** |
+| `linear_poa` | Simple Reference | 57.35 | 75.48 | 6.42% | +9.44 | 0.8841 |
+| `pvlib_pvwatts` | Physics-Informed | 56.06 | 74.07 | 6.28% | -11.76 | 0.8884 |
+| `hgbr_ml` | Machine Learning | **43.39** | **59.12** | **4.86%** | **+5.84** | **0.9289** |
 
 `hgbr_ml` achieves **24.7% lower MAE** than `pvlib_pvwatts` and wins across **all four seasons** (Winter `47.18`, Spring `52.59`, Summer `46.15`, Fall `41.70 kW`). Because `pvlib_pvwatts` has lower mean bias (`-3.48` vs `+13.64 kW`), both are retained side by side.
 

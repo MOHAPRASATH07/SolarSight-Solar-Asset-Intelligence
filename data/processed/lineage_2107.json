@@ -3,8 +3,8 @@
   "irradiance_raw_rows": 709883,
   "environment_raw_rows": 305319,
   "meter_duplicates": 29179,
-  "irradiance_duplicates": 105786,
-  "environment_duplicates": 67178,
+  "irradiance_duplicates": 66106,
+  "environment_duplicates": 29192,
   "unit_conversions": [
     {
       "source_column": "meter_revenue_grade_ac_output_meter_149578",

@@ -73,6 +73,13 @@ def evaluate_2107_quality(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame,
         & (q["ac_power_kw"] <= 1.0)
     )
 
+    # Inverter clipping indicator (pvanalytics-style): output hitting >= 700 kW ceiling
+    q["flag_inverter_clipping"] = (
+        q["ac_power_kw"].notna()
+        & ~q["flag_power_out_of_range"]
+        & (q["ac_power_kw"] >= 700.0)
+    )
+
     q["is_valid_for_modeling"] = (
         ~q["flag_missing_power"]
         & ~q["flag_missing_poa"]
@@ -120,6 +127,7 @@ def evaluate_2107_quality(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame,
         ("stuck_poa", "flag_stuck_poa", "medium", "POA stuck > 1 W/m2 for >= 3 hours"),
         ("night_generation", "flag_night_generation", "medium", "AC power > 5 kW when POA <= 5 W/m2"),
         ("daylight_zero_gen", "flag_daylight_zero_gen", "high", "AC power <= 1 kW when POA > 200 W/m2"),
+        ("inverter_clipping", "flag_inverter_clipping", "low", "AC power >= 700 kW inverter clipping ceiling"),
     ]
     issues = []
     total = len(q)
